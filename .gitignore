@@ -1,0 +1,22 @@
+# CRITICAL: Exclude large video file that exceeds GitHub's 100MB limit
+Robotics_Arm_Part_A/Final_Project_Demonstration.mp4
+
+# Python caches
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# MATLAB files
+*.asv
+*.mex*
+
+# Arduino build artifacts
+*.hex
+*.elf
+*.o
+
+# OS generated files
+Thumbs.db
+ehthumbs.db
+.DS_Store
